@@ -58,7 +58,7 @@ export default function Categories() {
           </p>
         </Reveal>
 
-        <div className="mt-10 grid grid-cols-2 gap-4 sm:gap-6 md:mt-14 lg:grid-cols-4">
+        <div className="mt-10 grid grid-cols-2 gap-4 sm:gap-6 md:mt-14 lg:grid-cols-3 lg:gap-8">
           {categories.map((category, index) => (
             <Reveal key={category.id} delay={Math.min(index * 0.08, 0.3)}>
               <CategoryCard
